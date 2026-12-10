@@ -75,3 +75,13 @@
     background-color: #E33CB7;
     margin-bottom: 10px;
   }
+
+  .Facebook, .Instagram, .LinkedIn, .Github {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 4px 6px;
+    font-family: 'Outfit', sans-serif;
+    text-decoration: none;
+  }
